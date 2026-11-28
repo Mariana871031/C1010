@@ -31,6 +31,6 @@ Cada editor del repositorio practicó con diferentes recursos en Markdown
 Las tablas se escribieron de la siguiente manera
 <img width="553" height="205" alt="Screenshot 2026-11-27 223909_edited" src="https://github.com/user-attachments/assets/966ab106-6410-492c-b409-8eda3c677a4f" />
 
-Las negritas se integraron de esta forma
+Las negritas y listado se integraron de esta forma
 <img width="457" height="267" alt="Captura de pantalla 2026-11-28 a la(s) 1 34 05 p m" src="https://github.com/user-attachments/assets/e692d05e-f569-463e-94f3-2b25c8260dfe" />
 
