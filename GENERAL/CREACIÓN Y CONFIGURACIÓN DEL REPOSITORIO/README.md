@@ -55,7 +55,7 @@ Los dos primeros comandos consultan los datos individuales y el último permite 
 
 ![Historial de los comandos de configuración](evidencias/CONFIGURACI%C3%93N%20DE%20GIT.png)
 
-*Fragmento del historial de comandos de configuración y consulta. Se ocultó el correo electrónico por privacidad.*
+*Fragmento del historial de comandos de configuración y consulta.*
 
 * Organización y continuidad del trabajo
 
