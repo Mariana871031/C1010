@@ -9,9 +9,9 @@ Para crear una carpeta en GitHub, es necesario seguir una serie de pasos:
            <img width="877" height="297" alt="image" src="https://github.com/user-attachments/assets/532687f6-1f3f-4c5f-868c-4b5d319674b1" />
 
 
-5. Crear un nuevo archivo: Hacemos clic en el botón Add file (Agregar archivo) y seleccionamos la opción Create new file (Crear nuevo archivo).
+5. Crear un nuevo archivo: Hacemos clic en el botón Add file (Agregar archivo) y seleccionamos la opción Create new file (Crear nuevo archivo).   
 
-6. Asignar un nombre a la carpeta: En el espacio donde se escribe el nombre del archivo, colocamos el nombre de la carpeta seguido de una diagonal / y el nombre de un archivo. Por ejemplo: Documentos/ejemplo.txt.
+6. Asignar un nombre a la carpeta: En el espacio donde se escribe el nombre del archivo, colocamos el nombre de la carpeta seguido de una diagonal / y el nombre de un archivo. Por ejemplo: C1010/ GENERAL/
 
 7. Guardar los cambios: Escribimos algún contenido en el archivo y hacemos clic en Commit changes (Confirmar cambios) para guardar la nueva carpeta y el archivo dentro del repositorio.
 
