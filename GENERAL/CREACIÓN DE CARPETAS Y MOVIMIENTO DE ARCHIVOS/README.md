@@ -20,3 +20,16 @@ Para crear una carpeta en GitHub, es necesario seguir una serie de pasos:
 9. Verificar la carpeta: Finalmente, regresamos al repositorio y comprobamos que la carpeta se haya creado correctamente.
                         <img width="673" height="315" alt="image" src="https://github.com/user-attachments/assets/6c8b9d15-6bb7-441a-bc05-8c0aeba714e1" />
 
+## MOVIMIENTO DE ARCHIVOS
+
+1. Abrir el repositorio: Buscamos y seleccionamos el repositorio donde se encuentra el archivo que deseamos mover.
+
+2. Seleccionar el archivo: Buscamos el archivo que queremos cambiar de ubicación y hacemos clic sobre él. Por ejemplo: **PROYECTO 1**
+
+3. Editar el archivo: Damos clic en el ícono del lápiz (Edit this file) para modificar su contenido y nombre.
+
+4. Cambiar la ubicación: En el campo donde aparece el nombre del archivo, escribimos el nombre de la carpeta seguido de una diagonal / y el nombre del archivo. Por ejemplo: **C1010/GENERAL/PROYECTO 1**
+
+6. Guardar los cambios en la opción **COMMIT CHANGES** para confirmar la modificación.
+
+7. Verificar el movimiento: Regresamos al repositorio y entramos a la carpeta para comprobar que el archivo se encuentre en su nueva ubicación.
