@@ -1,20 +1,19 @@
-# 1. Creación y configuración del repositorio
+* Creación y configuración del repositorio
 
 **Asignatura:** Introducción a la Programación Científica  
 **Programa:** Maestría en Bioinformática – UNIR México  
-**Responsable:** Mariana Martínez Meza
 
-## 1.1 Acceso a GitHub
+Acceso a GitHub
 
 Para iniciar la actividad, se ingresó a GitHub con una cuenta personal. El propósito fue crear un espacio de trabajo que permitiera organizar los archivos de la asignatura, registrar sus modificaciones y facilitar la colaboración entre los integrantes del equipo.
 
 ![Acceso a la plataforma GitHub](evidencias/ACCESO%20A%20GitHUB.png)
 
-*Figura 1. Acceso a GitHub desde la cuenta personal.*
+*Acceso a GitHub desde la cuenta personal.*
 
-## 1.2 Creación del repositorio
+* Creación del repositorio
 
-Se seleccionó la opción de crear un nuevo repositorio y establecí los siguientes parámetros:
+Se seleccionó la opción de crear un nuevo repositorio y se establecieron los siguientes parámetros:
 
 | Parámetro | Configuración | Justificación |
 | --- | --- | --- |
@@ -28,12 +27,12 @@ Se seleccionó la opción de crear un nuevo repositorio y establecí los siguien
 
 ![Parámetros de creación del repositorio](evidencias/CREACI%C3%93N%20DEL%20REPOSITORIO.png)
 
-*Figura 2. Parámetros seleccionados antes de crear el repositorio.*
+*Parámetros seleccionados antes de crear el repositorio.*
 
 Una vez definidos los parámetros, se seleccionó **Crear repositorio**. La activación del README y la selección de una licencia.
 **Repositorio:** [C1010](https://github.com/Mariana871031/C1010)
 
-## 1.3 Configuración de Git en el equipo local
+* Configuración de Git en el equipo local
 
 Se utilizó la terminal UCRT64 para configurar la identidad de trabajo en Git. Esta configuración permite asociar las confirmaciones de cambios (commits) con su autor y facilita la identificación de las aportaciones de cada integrante.
 
@@ -56,9 +55,9 @@ Los dos primeros comandos consultan los datos individuales y el último permite 
 
 ![Historial de los comandos de configuración](evidencias/CONFIGURACI%C3%93N%20DE%20GIT.png)
 
-*Figura 3. Fragmento del historial de comandos de configuración y consulta. Se ocultó el correo electrónico por privacidad.*
+*Fragmento del historial de comandos de configuración y consulta. Se ocultó el correo electrónico por privacidad.*
 
-## 1.4 Organización y continuidad del trabajo
+* Organización y continuidad del trabajo
 
 Para integrar la aportación de manera ordenada con las actividades de mis compañeros, se concentra la documentación de esta primera etapa en una carpeta específica, con un archivo README en formato Markdown y una subcarpeta para las evidencias. Esto permitirá identificar fácilmente las instrucciones y sus capturas correspondientes, sin duplicar los apartados de clonación, creación de archivos, registro de cambios y uso de Visual Studio Code que desarrollarán otros integrantes.
 
