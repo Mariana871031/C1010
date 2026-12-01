@@ -64,7 +64,7 @@ Para integrar la aportación de manera ordenada con las actividades de mis compa
 La actividad permitió establecer los parámetros iniciales del repositorio y configurar la identidad de Git en el equipo local. Esta primera etapa proporciona la base para continuar con la clonación y el desarrollo colaborativo del proyecto. Las evidencias muestran los parámetros seleccionados y el historial de los comandos ejecutados; este último no incluye las respuestas de la terminal.
 
 
-Cada integrante del equipo configuró su usuario y correo utilizando los siguientes cmomandos
+Cada integrante del equipo configuró su usuario y correo utilizando los siguientes comandos
 
 ```
 git config --global user.name "Nombre completo"
